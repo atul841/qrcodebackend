@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "start": "06:00",
+    "end": "11:59",
+    "dest": "/form?name=Atul"
+  },
+  {
+    "id": 2,
+    "start": "12:00",
+    "end": "17:59",
+    "dest": "/form?name=Atul-5"
+  },
+  {
+    "id": 3,
+    "start": "18:00",
+    "end": "23:59",
+    "dest": "/form?name=Atul-night"
+  },
+  {
+    "id": 4,
+    "start": "00:00",
+    "end": "05:59",
+    "dest": "/form?name=Atul-mid"
+  }
+]
